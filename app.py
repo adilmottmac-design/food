@@ -379,3 +379,13 @@ if __name__ == "__main__":
 
     port = int(os.getenv("PORT", "8000"))
     uvicorn.run("app:app", host="0.0.0.0", port=port, reload=False)
+
+
+
+streamlit>=1.40.0
+pypdf>=5.1.0
+faiss-cpu>=1.12.0
+numpy>=1.26.4
+scikit-learn>=1.6.0
+groq>=0.13.0
+
